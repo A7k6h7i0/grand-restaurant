@@ -1,36 +1,47 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Grand Restaurant
+
+A modern React replica of the [Grand Restaurant ThemeForest theme](https://themeforest.net/item/grand-restaurant-restaurant-cafe-theme/11812117), built with Next.js, TypeScript, Tailwind CSS, and Framer Motion.
+
+## Features
+
+- Full responsive design (mobile, tablet, desktop)
+- Parallax hero sections with scroll animations
+- Interactive menu cards with nutrition info on hover
+- Table booking reservation modal
+- Demo switcher panel (like the original theme)
+- Gallery with lightbox
+- Blog with individual post pages
+- Working Unsplash images (no broken links)
+
+## Pages
+
+- **Home** — Hero, founder quote, story, catering, menus, gallery, blog, contact
+- **About Us** — Restaurant story and founder
+- **Menus** — Starters, seafood, main course
+- **Gallery** — Photo grid with lightbox
+- **Blog** — Posts list and detail pages
+- **Find Us** — Location, hours, map
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Next.js 16 (App Router)
+- TypeScript
+- Tailwind CSS v4
+- Framer Motion
+- Lucide React icons
 
-## Learn More
+## Build
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm run build
+npm start
+```
